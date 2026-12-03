@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "8c63b25c58bb4872",
+    "type": "split",
+    "children": [
+      {
+        "id": "b05f2940137a9e99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a32555815b784019",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linux/Kernel/basic/Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c66b609ff04563a8",
+    "type": "split",
+    "children": [
+      {
+        "id": "3ad876d5d33a8e03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a58516d7fe1cae27",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "2ce16ad9325f3bd0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:进程(Process)",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "00e89950a0bedcf8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 332.5
+  },
+  "right": {
+    "id": "1ad5be3816336860",
+    "type": "split",
+    "children": [
+      {
+        "id": "576319dafefe8bbd",
+        "type": "tabs",
+        "dimension": 58.88157894736842,
+        "children": [
+          {
+            "id": "69b62a712a3df9a1",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "ActiveProject/C++/git 参考节点.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": false,
+                  "colorGroups": [],
+                  "collapse-display": false,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.9999999999999977,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "git 参考节点 的关系图"
+            }
+          },
+          {
+            "id": "8e8c9ab695292c2a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Android Framework/系统服务/AMS/Activity 启动过程.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Activity 启动过程 的反向链接列表"
+            }
+          },
+          {
+            "id": "57e932f8af9d2563",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "875546a94947cef6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Linux/Kernel/basic/Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖 的大纲"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "6586c270803d62ef",
+        "type": "tabs",
+        "dimension": 41.118421052631575,
+        "children": [
+          {
+            "id": "afd4a755d742f9da",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Linux/Kernel/basic/Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖.md",
+                "linksCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖 的出链列表"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 335.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:创建新数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "a32555815b784019",
+  "lastOpenFiles": [
+    "ActiveProject/C++/git 参考节点.md",
+    "ActiveProject/C++/FieldLab/项目框架.md",
+    "CS Web/Java/Java 并发.md",
+    "Linux/git/规范.md",
+    "CS Fundamental/C++/C 语言基础.md",
+    "CS Fundamental/C++/基础.md",
+    "CS Fundamental/C++/核心特性.md",
+    "CS Fundamental/SystemDesign/业务思想与系统设计进阶阶梯.md",
+    "CS Fundamental/C++/Cmake.md",
+    "CS Fundamental/C++/系统编程/文件 IO.md",
+    "CS Fundamental/C++/系统编程/进程间通信.md",
+    "Android/Android Framework/进程/进程间通信/Binder_IPC_Analysis.md",
+    "CS Fundamental/SystemDesign/Design.md",
+    "Android/Android Framework/进程/进程间通信/Binder 双向通信.md",
+    "Android/Android Framework/进程/进程间通信/Binder.md",
+    "Android/Android Framework/ShineOS/design/主页设计图.md",
+    "Android/Android Framework/ShineOS/design/wallpaper 应用页.md",
+    "Android/Android Framework/ShineOS/design/wallpaperpicker 页.md",
+    "Android/Android Framework/ShineOS/壁纸.md",
+    "template/Note properties.md",
+    "Daily Journal/UniVibe.md",
+    "Daily Journal/OpenRouter.md",
+    "Linux/Kernel/basic/Linux 内核模块：从编译构建、ELF 段到参数传递与模块依赖.md",
+    "Linux/Kernel/Subsystems/Bus subsystems",
+    "Linux/Kernel/driver-api",
+    "Linux/Kernel/core-api",
+    "Linux/Kernel/Subsystems/Core subsystems",
+    "Linux/Kernel/Subsystems/Storage interfaces",
+    "Linux/Kernel/Subsystems/Human interfaces",
+    "Linux/rootfs",
+    "Linux/Bootloader",
+    "Linux/Kernel/Subsystems",
+    "CS Fundamental/C++/CMake/CMakeLists.md",
+    "CS Fundamental/C++/CMake/CMake 构建.md",
+    "Linux/规划/系统图形 + 点云工程实践任务清单.md",
+    "Linux/Kernel/basic",
+    "Linux/图形/assets/${filename}_image/Pasted image 20260919161425.png",
+    "Linux/图形/assets/${filename}_image/Pasted image 20260908005813.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002433.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002554.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002614.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002632.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002651.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002519.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002204.png",
+    "Android/Android Framework/ShineOS/design/assets/${filename}_image/Pasted image 20260816002147.png",
+    "Android/Android Fundamental/System App/Launcher3/Canvas/数据加载.canvas",
+    "Android/Android Fundamental/System App/Launcher3/Canvas/Launcher 布局视图.canvas",
+    "新建文件夹/Android Fundamental/System App/Launcher3/Canvas/数据加载.canvas",
+    "新建文件夹/Android Fundamental/System App/Launcher3/Canvas/Launcher 布局视图.canvas",
+    "未命名.canvas",
+    "Daily Journal/报告/未命名.canvas",
+    "CS Fundamental/数据库/Redis.canvas"
+  ]
+}
